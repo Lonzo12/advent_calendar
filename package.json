@@ -1,0 +1,12 @@
+{
+  "name": "advent_calendar",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "run": ""
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": ""
+}
